@@ -1,0 +1,5 @@
+/target
+*.exe
+token.json
+config.json
+*.log
